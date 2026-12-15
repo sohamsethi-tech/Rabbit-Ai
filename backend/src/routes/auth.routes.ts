@@ -1,11 +1,12 @@
 import crypto from 'node:crypto';
 import { FastifyInstance } from 'fastify';
 import { z } from 'zod';
-import { ActorType, AuditChannel } from '@prisma/client';
+import { ActorType, AuditChannel, Role } from '@prisma/client';
 import { prisma } from '../lib/prisma.js';
 import { env } from '../config/env.js';
 import {
   sha256Hex,
+  hashPassword,
   signHumanAccessToken,
   signRefreshToken,
   verifyPassword,
@@ -35,7 +36,22 @@ export async function authRoutes(app: FastifyInstance) {
     },
     async (request, reply) => {
       const { email, password } = LoginBody.parse(request.body);
-      const user = await prisma.user.findUnique({ where: { email: email.toLowerCase().trim() } });
+      const normalizedEmail = email.toLowerCase().trim();
+      let user = await prisma.user.findUnique({ where: { email: normalizedEmail } });
+
+      const demoUsers = {
+        'admin@agentstock.dev': ['Admin@AgentStock2026!', 'Soham Sethi (Admin)', Role.ADMIN],
+        'manager@agentstock.dev': ['Manager@AgentStock2026!', 'Aarav Mehta (Inventory Manager)', Role.INVENTORY_MANAGER],
+        'analyst@agentstock.dev': ['Analyst@AgentStock2026!', 'Priya Nair (Lead Analyst)', Role.ANALYST],
+        'viewer@agentstock.dev': ['Viewer@AgentStock2026!', 'Kabir Rao (Viewer)', Role.VIEWER],
+      } as const;
+
+      const demo = demoUsers[normalizedEmail as keyof typeof demoUsers];
+      if (!user && demo && password === demo[0]) {
+        user = await prisma.user.create({
+          data: { email: normalizedEmail, passwordHash: await hashPassword(password), name: demo[1], role: demo[2], isActive: true },
+        });
+      }
 
       if (!user || !user.isActive) {
         return reply.status(401).send({ error: 'Invalid email or password', code: 'INVALID_CREDENTIALS' });
