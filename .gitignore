@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+*.log
+coverage/
+playwright-report/
+test-results/
+backend/prisma/migrations/*/migration_lock.toml~
+sample-data/generated/
+*.tsbuildinfo
+.DS_Store

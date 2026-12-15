@@ -1,0 +1,35 @@
+{
+  "name": "agentstock",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AgentStock: Agentic E-Commerce Admin & Inventory Management Platform",
+  "workspaces": [
+    "backend",
+    "frontend",
+    "mcp-server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n API,MCP,WEB -c cyan,magenta,green \"npm --workspace=backend run dev\" \"npm --workspace=mcp-server run dev\" \"npm --workspace=frontend run dev\"",
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:mcp": "npm --workspace=mcp-server run dev",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "build": "npm --workspace=backend run build && npm --workspace=mcp-server run build && npm --workspace=frontend run build",
+    "typecheck": "npm --workspace=backend run typecheck && npm --workspace=mcp-server run typecheck && npm --workspace=frontend run typecheck",
+    "lint": "npm --workspace=backend run lint && npm --workspace=mcp-server run lint && npm --workspace=frontend run lint",
+    "test": "npm --workspace=backend run test && npm --workspace=mcp-server run test",
+    "test:e2e": "npx playwright test",
+    "prisma:generate": "npm --workspace=backend run prisma:generate",
+    "prisma:migrate": "npm --workspace=backend run prisma:migrate",
+    "prisma:push": "npm --workspace=backend run prisma:push",
+    "seed": "npm --workspace=backend run seed",
+    "ingest:brand": "tsx scripts/brand-ingest/index.ts",
+    "generate:samples": "tsx scripts/generate-samples.ts",
+    "setup:brand": "tsx scripts/setup-brand.ts",
+    "mcp:smoke": "tsx scripts/mcp-smoke-test.ts"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

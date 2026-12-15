@@ -1,0 +1,54 @@
+services:
+  - type: web
+    name: agentstock-backend
+    runtime: node
+    plan: free
+    rootDir: .
+    buildCommand: npm ci && npm --workspace=backend run prisma:generate && npm --workspace=backend run build
+    startCommand: npx --workspace=backend prisma migrate deploy && npm --workspace=backend run start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 4000
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_ACCESS_SECRET
+        generateValue: true
+      - key: JWT_REFRESH_SECRET
+        generateValue: true
+      - key: AGENT_JWT_SECRET
+        generateValue: true
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: CORS_ORIGINS
+        sync: false
+      - key: PUBLIC_API_URL
+        sync: false
+      - key: PUBLIC_FRONTEND_URL
+        sync: false
+      - key: MCP_PUBLIC_URL
+        sync: false
+      - key: LLM_PROVIDER
+        value: gemini
+      - key: GEMINI_API_KEY
+        sync: false
+
+  - type: web
+    name: agentstock-mcp
+    runtime: node
+    plan: free
+    rootDir: .
+    buildCommand: npm ci && npm --workspace=mcp-server run build
+    startCommand: npm --workspace=mcp-server run start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MCP_PORT
+        value: 4001
+      - key: AGENTSTOCK_API_URL
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false

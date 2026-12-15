@@ -1,0 +1,36 @@
+{
+  "_comment": "Sample MCP client configurations for Claude Desktop, Cursor, and Antigravity. Replace bearer token or client credentials as needed.",
+  "claudeDesktop": {
+    "mcpServers": {
+      "agentstock-local-stdio": {
+        "command": "npm",
+        "args": ["--prefix", "/Users/sohamsethi/Desktop/Prac", "--workspace=mcp-server", "run", "start:stdio"],
+        "env": {
+          "AGENTSTOCK_API_URL": "http://localhost:4000",
+          "AGENTSTOCK_AGENT_CLIENT_ID": "agent-ops",
+          "AGENTSTOCK_AGENT_CLIENT_SECRET": "agsk_ops_demo_key_2026_soham"
+        }
+      }
+    }
+  },
+  "cursor": {
+    "mcpServers": {
+      "agentstock-http": {
+        "url": "http://localhost:4001/mcp",
+        "headers": {
+          "Authorization": "Bearer <PASTE_AGENT_JWT_FROM_POST_/agent/v1/auth/token>"
+        }
+      }
+    }
+  },
+  "antigravity": {
+    "mcpServers": {
+      "agentstock": {
+        "serverUrl": "http://localhost:4001/mcp",
+        "headers": {
+          "Authorization": "Bearer <PASTE_AGENT_JWT_FROM_POST_/agent/v1/auth/token>"
+        }
+      }
+    }
+  }
+}

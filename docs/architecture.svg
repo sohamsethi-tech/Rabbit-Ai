@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" font-family="Inter, system-ui, sans-serif">
+  <rect width="960" height="440" fill="#0f172a" rx="14"/>
+  <text x="28" y="38" fill="#f8fafc" font-size="18" font-weight="700">AgentStock — System Architecture (Soham Sethi)</text>
+  <rect x="28" y="65" width="210" height="80" rx="10" fill="#1e293b" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="44" y="95" fill="#e2e8f0" font-size="13" font-weight="700">Admin Web App (:5173)</text>
+  <text x="44" y="116" fill="#94a3b8" font-size="11">React + Vite + Recharts</text>
+  <text x="44" y="132" fill="#94a3b8" font-size="11">Prompt Console · /evaluate</text>
+
+  <rect x="28" y="175" width="210" height="80" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="44" y="205" fill="#e2e8f0" font-size="13" font-weight="700">External AI Agents</text>
+  <text x="44" y="226" fill="#94a3b8" font-size="11">/agent/v1/* + /.well-known</text>
+  <text x="44" y="242" fill="#94a3b8" font-size="11">Cursor JSON · ETag · JSON-LD</text>
+
+  <rect x="28" y="285" width="210" height="80" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="44" y="315" fill="#e2e8f0" font-size="13" font-weight="700">MCP Clients</text>
+  <text x="44" y="336" fill="#94a3b8" font-size="11">Claude Desktop / Cursor</text>
+  <text x="44" y="352" fill="#94a3b8" font-size="11">MCP Server (:4001 / stdio)</text>
+
+  <rect x="300" y="65" width="330" height="300" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="320" y="95" fill="#f8fafc" font-size="14" font-weight="700">Fastify Backend (:4000)</text>
+  <rect x="320" y="112" width="290" height="44" rx="8" fill="#0f172a" stroke="#475569"/>
+  <text x="334" y="138" fill="#a5b4fc" font-size="12" font-weight="600">RBAC &amp; OAuth2 Agent Scope Middleware</text>
+  <rect x="320" y="168" width="290" height="52" rx="8" fill="#0f172a" stroke="#475569"/>
+  <text x="334" y="191" fill="#6ee7b7" font-size="12" font-weight="600">Shared Typed Zod Tool Registry</text>
+  <text x="334" y="209" fill="#94a3b8" font-size="11">Gemini 2.5 Flash + Deterministic Fallback</text>
+  <rect x="320" y="232" width="290" height="52" rx="8" fill="#0f172a" stroke="#475569"/>
+  <text x="334" y="255" fill="#fcd34d" font-size="12" font-weight="600">Excel Engine · DashboardSpec · Insights</text>
+  <text x="334" y="273" fill="#94a3b8" font-size="11">50k+ Streaming · Recharts · Z-Score</text>
+  <rect x="320" y="296" width="290" height="52" rx="8" fill="#0f172a" stroke="#475569"/>
+  <text x="334" y="319" fill="#f9a8d4" font-size="12" font-weight="600">7-Stage Brand Setup Pipeline</text>
+  <text x="334" y="337" fill="#94a3b8" font-size="11">Shopify GraphQL / products_export.csv</text>
+
+  <rect x="700" y="115" width="230" height="110" rx="12" fill="#1e293b" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="720" y="148" fill="#f8fafc" font-size="14" font-weight="700">PostgreSQL 16</text>
+  <text x="720" y="170" fill="#cbd5e1" font-size="11">Prisma ORM + Migrations</text>
+  <text x="720" y="188" fill="#cbd5e1" font-size="11">AuditLog (Before/After)</text>
+  <text x="720" y="206" fill="#cbd5e1" font-size="11">StockMovement Ledger</text>
+
+  <rect x="700" y="255" width="230" height="110" rx="12" fill="#1e293b" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="720" y="288" fill="#f8fafc" font-size="14" font-weight="700">Agentic Artifacts</text>
+  <text x="720" y="310" fill="#cbd5e1" font-size="11">/.well-known/agent.json</text>
+  <text x="720" y="328" fill="#cbd5e1" font-size="11">/llms.txt · /openapi.json</text>
+  <text x="720" y="346" fill="#cbd5e1" font-size="11">application/ld+json</text>
+
+  <line x1="238" y1="105" x2="300" y2="135" stroke="#6366f1" stroke-width="2"/>
+  <line x1="238" y1="215" x2="300" y2="195" stroke="#10b981" stroke-width="2"/>
+  <line x1="238" y1="325" x2="300" y2="255" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="630" y1="175" x2="700" y2="170" stroke="#a855f7" stroke-width="2"/>
+  <line x1="630" y1="315" x2="700" y2="310" stroke="#22c55e" stroke-width="2"/>
+</svg>

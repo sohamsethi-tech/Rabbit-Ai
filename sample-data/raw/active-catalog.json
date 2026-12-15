@@ -1,0 +1,2559 @@
+{
+  "brand": {
+    "name": "Blackberrys",
+    "slug": "blackberrys",
+    "url": "https://blackberrys.com",
+    "platform": "shopify",
+    "currency": "INR",
+    "description": "Real product catalog ingested live from https://blackberrys.com via Shopify /products.json; inventory levels & 12-month sales orders are synthetic (seeded RNG).",
+    "logoUrl": "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-textured-leather-belt-dylan_1_27fad826-dabd-453b-b39e-5b86f5ced306.jpg?v=1791809745",
+    "dataSourceNote": "Real catalog fetched from https://blackberrys.com/products.json on 2026-12-15T11:42:31.901Z; inventory & sales data are clearly labelled synthetic."
+  },
+  "categories": [
+    {
+      "name": "FOOTWEAR AND ACCESSORIES",
+      "slug": "footwear-and-accessories",
+      "description": "FOOTWEAR AND ACCESSORIES collection from Blackberrys"
+    },
+    {
+      "name": "men-trousers",
+      "slug": "men-trousers",
+      "description": "men-trousers collection from Blackberrys"
+    },
+    {
+      "name": "Formal Shirts",
+      "slug": "formal-shirts",
+      "description": "Formal Shirts collection from Blackberrys"
+    },
+    {
+      "name": "Three Piece Suits",
+      "slug": "three-piece-suits",
+      "description": "Three Piece Suits collection from Blackberrys"
+    },
+    {
+      "name": "khakis",
+      "slug": "khakis",
+      "description": "khakis collection from Blackberrys"
+    },
+    {
+      "name": "Blazers",
+      "slug": "blazers",
+      "description": "Blazers collection from Blackberrys"
+    }
+  ],
+  "products": [
+    {
+      "title": "Black Textured Leather Belt - Dylan",
+      "handle": "black-textured-leather-belt-dylan",
+      "description": "The belt is made from genuine leather with a textured finish that adds subtle depth to a simple accessory. Its single side pinup closure provides a clean, straightforward fastening. Designed in black, it pairs with formal trousers and casual denim, making it suitable for both dressed-up and everyday looks. Its simple construction keeps the design easy to style across different outfits.",
+      "vendor": "Blackberrys",
+      "categorySlug": "footwear-and-accessories",
+      "categoryName": "FOOTWEAR AND ACCESSORIES",
+      "tags": [
+        "ALLMINUSSUITS",
+        "AW26",
+        "BELT",
+        "FIRSTLOVE",
+        "FORMAL WEAR",
+        "PROMOAW1",
+        "PROMOAW24",
+        "RETURNABLE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-textured-leather-belt-dylan_1_27fad826-dabd-453b-b39e-5b86f5ced306.jpg?v=1791809745",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-textured-leather-belt-dylan_2_172157d4-7a1e-4186-8ad7-833c3b6ffccb.jpg?v=1791809746",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-textured-leather-belt-dylan_3_64ee47fb-fb8b-4157-bcdc-d94704a7cfb3.jpg?v=1791809745",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-textured-leather-belt-dylan_4_b64fba47-c97d-4a2d-b230-148de39e7209.jpg?v=1791809744"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520548714",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLMINUSSUITS",
+          "price": 1499,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520548721",
+          "title": "42",
+          "size": "42",
+          "colour": "ALLMINUSSUITS",
+          "price": 1499,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520548707",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLMINUSSUITS",
+          "price": 1499,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Black Leather Boots With Zipper - Buck",
+      "handle": "black-boots-crust-leather-product-buck",
+      "description": "Evenings that call for smart-casual footing find a dependable answer here. Black anchors the rest of the outfit, pulling focus without ever feeling loud. Textured crust leather covers the exterior, giving the surface quiet depth instead of a plain shine. Elastic side panels slip on easily, while the inner zip means no fumbling at the door. A low block heel and slim silhouette keep the boot sharp enough for shirts and trousers alike. Styling Tip Finish dark denim and a knit with this pair for evening plans. Features - Textured crust leather exterior - Elastic side panels for easy slip-on - Inner zip closure",
+      "vendor": "Blackberrys",
+      "categorySlug": "footwear-and-accessories",
+      "categoryName": "FOOTWEAR AND ACCESSORIES",
+      "tags": [
+        "ALLMINUSSUITS",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "footwear",
+        "FORMAL SHOE",
+        "fresheasyrewards",
+        "PROMOAW24"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/FB000023Z1_1.png?v=1796130927",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/FB000023Z1_2.png?v=1796130928",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/FB000023Z1_3.png?v=1796130929",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/FB000023Z1_5.png?v=1796130928"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520082980",
+          "title": "5",
+          "size": "5",
+          "colour": "ALLMINUSSUITS",
+          "price": 6999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520082997",
+          "title": "6",
+          "size": "6",
+          "colour": "ALLMINUSSUITS",
+          "price": 6999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520083000",
+          "title": "7",
+          "size": "7",
+          "colour": "ALLMINUSSUITS",
+          "price": 6999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520083017",
+          "title": "8",
+          "size": "8",
+          "colour": "ALLMINUSSUITS",
+          "price": 6999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Brown Leather Boots With Zipper - Buck",
+      "handle": "brown-boots-crust-leather-product-buck",
+      "description": "Evenings that call for smart-casual footing find a dependable answer here. Brown anchors the rest of the outfit, pulling focus without ever feeling loud. Textured crust leather covers the exterior, giving the surface quiet depth instead of a plain shine. Elastic side panels slip on easily, while the inner zip means no fumbling at the door. A low block heel and slim silhouette keep the boot sharp enough for shirts and trousers alike. Styling Tip Finish dark denim and a knit with this pair for evening plans. Features - Textured crust leather exterior - Elastic side panels for easy slip-on - Inner zip closure",
+      "vendor": "Blackberrys",
+      "categorySlug": "footwear-and-accessories",
+      "categoryName": "FOOTWEAR AND ACCESSORIES",
+      "tags": [
+        "ALLMINUSSUITS",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "footwear",
+        "FORMAL SHOE",
+        "fresheasyrewards",
+        "PROMOAW24"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/FB000023C2_1.png?v=1796129536",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/FB000023C2_2.png?v=1796129536",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/FB000023C2_3.png?v=1796129536",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/FB000023C2_4.png?v=1796129536"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520083048",
+          "title": "5",
+          "size": "5",
+          "colour": "ALLMINUSSUITS",
+          "price": 6999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520083055",
+          "title": "6",
+          "size": "6",
+          "colour": "ALLMINUSSUITS",
+          "price": 6999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520083062",
+          "title": "7",
+          "size": "7",
+          "colour": "ALLMINUSSUITS",
+          "price": 6999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520083079",
+          "title": "8",
+          "size": "8",
+          "colour": "ALLMINUSSUITS",
+          "price": 6999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Black Solid Trouser - Quaf",
+      "handle": "black-solid-trouser-quaf",
+      "description": "Black reads sharp without trying hard, pulling the rest of an outfit into line. This straight fit trouser keeps a clean front finish, free of any extra styling, so the line stays uncluttered from waist to hem. The comfort fit gives room through the seat and thigh, built for long desk days or back-to-back meetings. Finished in polyester that resists creasing, it holds its shape through a full day of wear. Styling Tip Anchor the look with a slim navy tie and black oxfords for formal settings. Highlights - Clean front design - Comfort fit through seat and thigh - Crease-resistant polyester fabric",
+      "vendor": "Blackberrys",
+      "categorySlug": "men-trousers",
+      "categoryName": "men-trousers",
+      "tags": [
+        "ALLBOTTOMWEAR",
+        "ALLBTL",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "FRESHWARDROBE",
+        "PROMOAW1",
+        "PROMOAW24"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-solid-trouser-quaf_1_e68b8a5a-da7c-4555-946c-15bed3714111.jpg?v=1796816119",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-solid-trouser-quaf_2_48a51fc1-4e81-44ad-ba31-65f9ca4b0acb.jpg?v=1796816119",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-solid-trouser-quaf_3_4926ddec-48dd-48f7-a046-6ef5a936b1d7.jpg?v=1796816119",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-solid-trouser-quaf_4_b5fb32ca-cc7e-4b9b-b856-4629de7b69d3.jpg?v=1796816119"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520551264",
+          "title": "28",
+          "size": "28",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 4599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520551271",
+          "title": "30",
+          "size": "30",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 4599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520551288",
+          "title": "32",
+          "size": "32",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 4599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520551295",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 4599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Dark Olive Textured Trouser - Menelo",
+      "handle": "dark-olive-textured-trouser-menelo",
+      "description": "A fine dobby weave runs through this trouser, adding subtle texture without pulling focus. Dark Olive leans away from the usual black-and-navy formal rotation, giving your shirts something fresher to sit against. Cut in a comfort fit with high rise waist, it sits clean through the front with no visible pleats. Cross pockets and a button closure keep the finish neat, while the stretch blend moves with you through long days. It holds its shape from morning meetings to evening plans. Styling Tip Team it with a crisp white shirt and tan loafers for client-facing days. Highlights - Comfort fit with high rise waist - Dobby weave for subtle texture - Stretch blend for all-day comfort",
+      "vendor": "Blackberrys",
+      "categorySlug": "men-trousers",
+      "categoryName": "men-trousers",
+      "tags": [
+        "ALLBOTTOMWEAR",
+        "ALLBTL",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "FRESHWARDROBE",
+        "PROMOAW1",
+        "PROMOAW24"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/dark-olive-textured-trouser-menelo_1_9f9a1ea5-fc63-4a45-93fc-3187b2350978.jpg?v=1796816115",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/dark-olive-textured-trouser-menelo_2_d0aec3d3-0a3a-4ae6-b10f-a5179d6bcac2.jpg?v=1796816115",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/dark-olive-textured-trouser-menelo_3_ccd4413c-608b-4a86-a4ae-2aae2bab6205.jpg?v=1796816116",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/dark-olive-textured-trouser-menelo_4_39931296-a171-409c-8e0b-2b5bf5aa94f1.jpg?v=1796816115"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520551424",
+          "title": "28",
+          "size": "28",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3799,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520551431",
+          "title": "30",
+          "size": "30",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3799,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520551448",
+          "title": "32",
+          "size": "32",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3799,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520551455",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3799,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Grey Solid Trouser - Glide",
+      "handle": "grey-solid-trouser-glide",
+      "description": "Board meetings and long desk days need a trouser that holds its shape, and this one works through both without fuss. Grey stays the one shade that never needs a second thought against any shirt in rotation. The wool-blend fabric gives it a touch of structure while staying comfortable through the day. Cut in a comfort fit with a straight leg, it sits clean through the front with no visible creasing at the hip. The waist and rise are built for all-day wear, right through to the evening. Styling Tip Finish the look with a light blue shirt and black oxfords for the boardroom. Highlights - Comfort fit with straight leg - Wool-blend fabric for structure - Clean front finish",
+      "vendor": "Blackberrys",
+      "categorySlug": "men-trousers",
+      "categoryName": "men-trousers",
+      "tags": [
+        "ALLBOTTOMWEAR",
+        "ALLBTL",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "FRESHWARDROBE",
+        "PROMOAW1",
+        "PROMOAW24"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-solid-trouser-glide_1_9317f2db-7084-4cab-953c-4f901783970c.jpg?v=1796816118",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-solid-trouser-glide_2_2cbfafb9-5be1-4357-93fa-b702a3688abc.jpg?v=1796816118",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-solid-trouser-glide_3_7c0e7056-62ed-44a7-8620-cb5c624d3553.jpg?v=1796816117",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-solid-trouser-glide_4_92ed6f57-3af4-48d7-ab42-4e8c97263045.jpg?v=1796816118"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520550861",
+          "title": "28",
+          "size": "28",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 4599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520550878",
+          "title": "30",
+          "size": "30",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 4599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520550885",
+          "title": "32",
+          "size": "32",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 4599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520550892",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 4599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Grey Textured Trouser - Menelo",
+      "handle": "grey-textured-trouser-menelo",
+      "description": "Dobby weave gives this trouser a subtle texture that reads sharp under office light without trying too hard. Grey carries the whole thing off easily, slipping between a crisp shirt and a knit without ever looking out of place. The comfort fit sits at a high rise and runs straight through the leg, built to move rather than restrict. Cross pockets and a clean button closure keep the front flat and uncluttered. It holds its shape through long desk days and straight into evening plans. Styling Tip Try a half-tucked linen shirt and loafers for a relaxed take on formal. Highlights - Dobby weave for subtle texture - High-rise comfort fit, straight leg - Cross pockets with clean front",
+      "vendor": "Blackberrys",
+      "categorySlug": "men-trousers",
+      "categoryName": "men-trousers",
+      "tags": [
+        "ALLBOTTOMWEAR",
+        "ALLBTL",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "FRESHWARDROBE",
+        "PROMOAW1",
+        "PROMOAW24"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-textured-trouser-menelo_1_41c2dd10-5306-4894-87e2-4063e88cc207.jpg?v=1796816117",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-textured-trouser-menelo_2_bf5a4b05-671a-44fc-83a4-6813c7fdd9cf.jpg?v=1796816117",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-textured-trouser-menelo_3_eea1e455-32f4-4c6b-aee7-660d5fb3d450.jpg?v=1796816117",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-textured-trouser-menelo_4_a9092d62-cca1-4057-abbf-11f11be9f290.jpg?v=1796816117"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520551349",
+          "title": "28",
+          "size": "28",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3799,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520551356",
+          "title": "30",
+          "size": "30",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3799,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520551363",
+          "title": "32",
+          "size": "32",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3799,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520551370",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3799,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Black Unwrinkle Textured Shirt - Pine",
+      "handle": "black-unwrinkle-textured-shirt-pine",
+      "description": "Black holds its own against every other shade in a formal wardrobe, which is exactly why this shirt earns repeat wear. The dobby stripe weave adds quiet texture without shouting for attention. Cut in an comfort fit for room through the body, it pairs a semi-cut away collar with a clean button placket and a patch pocket. Pure cotton keeps it breathable through long days at the desk or in meetings. Styling Tip Finish the look with a charcoal tie and black oxfords for board meetings. Highlights - Dobby weave for subtle texture - Comfort fit for all-day ease - Patch pocket detail",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-unwrinkle-textured-shirt-pine_1_cc72b01d-1f8b-4d38-8110-abec9c737170.jpg?v=1796816127",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-unwrinkle-textured-shirt-pine_2_6b57f338-905d-4034-b6c6-1bb5cf3958f2.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-unwrinkle-textured-shirt-pine_3_a096ce01-6f15-4f45-8dbe-2db7bf3310f9.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-unwrinkle-textured-shirt-pine_4_4836edea-8271-4413-9371-b9791b029d06.jpg?v=1796816127"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520549278",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3399,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520549285",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3399,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520549292",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3399,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520549308",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3399,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Blue Giza Cotton Textured Shirt - Violet",
+      "handle": "blue-giza-cotton-textured-shirt-violet",
+      "description": "Boardrooms and client calls both call for this shirt. Blue lands somewhere between crisp and calm, pairing easily with navy or grey without ever feeling flat. The dobby weave gives it quiet texture, while the cotton-polyester blend keeps it easy to maintain through long days. Cut in the comfort fit for comfortable movement, it has a semi-cut away collar, patch pocket and button closure that finish the look cleanly. Reliable for office wear and client-facing formal settings alike. Styling Tip Match it with charcoal trousers and a slim tie for a client-ready look. Highlights - Comfort fit for easy movement - Dobby weave adds subtle texture - Semi-cut away collar with patch pocket",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/blue-giza-cotton-textured-shirt-violet_1_8c19e48d-2c99-49b5-b682-397e691011d3.jpg?v=1796816125",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/blue-giza-cotton-textured-shirt-violet_2_dfdd2a8c-0330-4423-9797-5126afce609b.jpg?v=1796816125",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/blue-giza-cotton-textured-shirt-violet_3_57c99614-eca5-40b1-97ac-dfa2f90cee3a.jpg?v=1796816125",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/blue-giza-cotton-textured-shirt-violet_4_93b7cd9e-0fc1-44a8-9233-6df936fa5191.jpg?v=1796816125"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520531327",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3399,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520531334",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3399,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520531341",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3399,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520531358",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3399,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Navy Giza Cotton Stripe Shirt - Maple",
+      "handle": "navy-giza-cotton-stripe-shirt-maple",
+      "description": "The chest pocket sits clean against fine navy stripes, keeping the front uncluttered. Navy carries real weight here, setting a tone sharper than plain blue without tipping into black. Cut in the India regular fit, the shirt follows the Indian physique with a cleaner chest and no-show waist. Pure cotton keeps the fabric breathable through long hours. The semi-cut away collar and button placket finish it for formal wear. Styling Tip Keep a navy tie and black derbies nearby for a boardroom-ready finish. Highlights - Semi-cut away collar design - Chest pocket detailing - 100% cotton for all-day comfort",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-giza-cotton-stripe-shirt-maple_1_bbce20aa-aa69-4930-9f22-7926874bfc34.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-giza-cotton-stripe-shirt-maple_2_81abf87c-75c7-4ff7-b99c-5c0e90cedb7d.jpg?v=1796816125",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-giza-cotton-stripe-shirt-maple_3_54171149-b4c6-4510-a119-2ffbfa19e412.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-giza-cotton-stripe-shirt-maple_4_5a37dc2f-5a59-44ec-b124-76eee5bd6054.jpg?v=1796816126"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520531242",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520531259",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520531266",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520531273",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Camel Unwrinkle Solid Shirt - Sylvia",
+      "handle": "camel-unwrinkle-solid-shirt-sylvia",
+      "description": "Camel anchors this shirt in a shade that works harder than navy or white on a crowded hanger. Cut in the Regular fit, it sits close through the chest and shoulder without pulling, built for the Indian frame. The 100% cotton fabric breathes through long office hours and keeps its shape wash after wash. A patch pocket and button closure keep the front clean and simple. Finished with a collar neck that holds its line from morning meetings to evening plans. Styling Tip Match it with black trousers and a leather belt for a clean office look. Highlights - Regular fit for the Indian frame - 100% cotton for breathable comfort - Patch pocket with button closure",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE",
+        "HONCHOS4"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/camel-unwrinkle-solid-shirt-sylvia_1_a08015c1-0c74-40de-bf7c-44d5a1b9d6fd.jpg?v=1796816124",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/camel-unwrinkle-solid-shirt-sylvia_2_3a988f71-70cb-4696-aadf-870962352509.jpg?v=1796816125",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/camel-unwrinkle-solid-shirt-sylvia_3_b1ce5ca3-97ad-4168-a43c-2db787407348.jpg?v=1796816125",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/camel-unwrinkle-solid-shirt-sylvia_4_a7c34071-f355-417e-bc86-5411ce5bb9b3.jpg?v=1796816125"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520527948",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520527955",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520527962",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520527979",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Navy Three Piece Textured Suit - Liston",
+      "handle": "navy-three-piece-textured-suit-liston",
+      "description": "A fine dobby texture runs through this three-piece suit, catching light without ever looking loud. Navy leans away from the usual flat formalwear shade, giving the jacket, waistcoat and trouser a quiet richness instead. The notch lapel jacket and waistcoat pair with a regular fit trouser at mid rise, cut close through the body for a sharp line. Flap pockets and button closures keep the finish clean and traditional. It's built for weddings, receptions and formal evenings that call for the full set. Styling Tip Team the jacket with the waistcoat alone on warmer evenings for a lighter formal look. Highlights - Notch lapel 3-piece construction - Regular fit through jacket and trouser - Flap pockets with button closure",
+      "vendor": "Blackberrys",
+      "categorySlug": "three-piece-suits",
+      "categoryName": "Three Piece Suits",
+      "tags": [
+        "ALLDIGITM",
+        "ALLSNB",
+        "APPARELS",
+        "blazers_slim",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "FRESHWARDROBE",
+        "RETURNABLE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-three-piece-textured-suit-liston_1_4dd42591-063e-419e-be25-a51099af3825.jpg?v=1796816115",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-three-piece-textured-suit-liston_2_248c028a-b336-4c3e-9ead-dc81463771be.jpg?v=1796816114",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-three-piece-textured-suit-liston_3_357ec457-84af-40f3-a4a8-fd060bc8aa05.jpg?v=1796816115",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-three-piece-textured-suit-liston_4_13be31b9-3a72-4cb8-a411-93b893c4a7a2.jpg?v=1796816115"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520470855",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLDIGITM",
+          "price": 17999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520470862",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLDIGITM",
+          "price": 17999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520470879",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLDIGITM",
+          "price": 17999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520470886",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLDIGITM",
+          "price": 17999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Mid Brown Giza Cotton Solid Shirt - Emulsion",
+      "handle": "mid-brown-giza-cotton-solid-shirt-emulsion",
+      "description": "Long days at the desk call for a shirt that doesn't need constant fixing, and this one obliges. Mid Brown sits comfortably between the usual black and navy formal staples, giving your rotation something a little different without trying too hard. The cotton-lurex blend adds a faint sheen that catches light subtly under office lighting. Cut in the Comfort fit, it moves freely through the shoulders and chest. A semi-cut away collar, patch pocket and button placket round out a clean, considered finish. Styling Tip Wear it with beige trousers and brown derbies for a warm, understated office look. Highlights - Comfort fit for relaxed movement - Semi-cut away collar design - Patch pocket detail",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE",
+        "HONCHOS4"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mid-brown-giza-cotton-solid-shirt-emulsion_1_d18f9e59-a368-4f13-8679-06b026a5252a.jpg?v=1796816124",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mid-brown-giza-cotton-solid-shirt-emulsion_2_b1e9ec6d-c70d-4075-ad9a-e5e15e46b549.jpg?v=1796816125",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mid-brown-giza-cotton-solid-shirt-emulsion_3_d4246587-cc92-4253-bb13-8c2fd9740934.jpg?v=1796816124",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mid-brown-giza-cotton-solid-shirt-emulsion_4_eb97cad9-9a0d-49b7-9f95-d60e6fbc957d.jpg?v=1796816125"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520456996",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520457009",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520457016",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520457023",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Khaki Solid Khakis - Sinai",
+      "handle": "khaki-solid-khakis-sinai-b",
+      "description": "A smooth cotton finish gives this trouser a clean, matte surface that holds its shape through the day. Khaki brings quiet flexibility to a wardrobe, pairing easily with most shirts without ever feeling plain. The B-95 regular fit sits naturally at the waist and tapers cleanly from the knee down. Slant pockets and a clean front keep the silhouette uncluttered, while a touch of elastane adds easy movement. Smart enough for the office, relaxed enough for weekends. Styling Tip Keep a crisp white shirt tucked in for a sharp office-ready pairing. Highlights - Slim comfort fit tapers from knee - Slant pockets with clean front - Stretch cotton for easy movement",
+      "vendor": "Blackberrys",
+      "categorySlug": "khakis",
+      "categoryName": "khakis",
+      "tags": [
+        "ALLBOTTOMWEAR",
+        "ALLBTL",
+        "APPARELS",
+        "CASUALCRM",
+        "chinos",
+        "ERKAHKIS",
+        "FIRSTLOVE",
+        "fresheasyrewards"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/khaki-solid-khakis-sinai-b_1_371985ed-b525-4e93-82a0-47b66dfff440.jpg?v=1796816123",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/khaki-solid-khakis-sinai-b_2_efea77b0-5465-4b62-bc51-6e6129a0a7cf.jpg?v=1796816123",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/khaki-solid-khakis-sinai-b_3_b2627371-c07b-44d1-8f83-3ff9870eaaaf.jpg?v=1796816123",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/khaki-solid-khakis-sinai-b_4_78447a22-c3a8-4e2a-b4db-4b6e00a4000c.jpg?v=1796816123"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520386347",
+          "title": "28",
+          "size": "28",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520386354",
+          "title": "30",
+          "size": "30",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520386361",
+          "title": "32",
+          "size": "32",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520386378",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Dusty Pink Giza Cotton Solid Shirt - Emulsion",
+      "handle": "dusty-pink-giza-cotton-solid-shirt-emulsion",
+      "description": "Long days at the desk call for a shirt that doesn't need constant fixing, and this one obliges. Dusty Pink sits comfortably between the usual black and navy formal staples, giving your rotation something a little different without trying too hard. The cotton-lurex blend adds a faint sheen that catches light subtly under office lighting. Cut in the Comfort fit, it moves freely through the shoulders and chest. A semi-cut away collar, patch pocket and button placket round out a clean, considered finish. Styling Tip Wear it with beige trousers and brown derbies for a warm, understated office look. Highlights - Comfort fit for relaxed movement - Semi-cut away collar design - Patch pocket detail",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE",
+        "HONCHOS4"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/dusty-pink-giza-cotton-solid-shirt-emulsion_1_f95a37be-39a1-4520-96e8-426685160efb.jpg?v=1796816127",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/dusty-pink-giza-cotton-solid-shirt-emulsion_2_9341ad45-8074-4b12-a81e-a926319ce7b4.jpg?v=1796816127",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/dusty-pink-giza-cotton-solid-shirt-emulsion_3_156879dc-039a-4d0a-999f-598a8b52992d.jpg?v=1796816127",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/dusty-pink-giza-cotton-solid-shirt-emulsion_4_2c5984b3-027a-47f6-8cf9-a1c8abe572f2.jpg?v=1796816127"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520457078",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520457085",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520457092",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520457108",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Grey Techpro Textured Blazer - Bexit",
+      "handle": "grey-techpro-textured-blazer-bexit",
+      "description": "Grey keeps this blazer sharp without pulling focus from the rest of the outfit. The textured weave adds depth to the finish, while a nylon-polyester-elastane blend gives it stretch that moves with you through the day. Cut in a slim fit, it holds a clean line from shoulder to hem. Flap pockets, a notch lapel and button closure round off the tailoring, making it equally suited to the office and evenings after. Styling Tip Pair it with a plain shirt and tapered trousers for a smart, uncluttered look. Highlights - Slim fit silhouette - Stretch fabric blend for movement - Flap pockets with notch lapel",
+      "vendor": "Blackberrys",
+      "categorySlug": "blazers",
+      "categoryName": "Blazers",
+      "tags": [
+        "ALLSNB",
+        "APPARELS",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "NETWORK",
+        "PROMOAW24"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-techpro-textured-blazer-bexit_1_d23e1e41-2dcd-4921-b745-ef100dd501a8.jpg?v=1796816112",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-techpro-textured-blazer-bexit_2_5e25e55f-1e71-471c-b9db-5a58ea1790a0.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-techpro-textured-blazer-bexit_3_fc64c5f3-9f50-4d0d-8f60-493211c8a073.jpg?v=1796816112",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-techpro-textured-blazer-bexit_4_6c27e0c2-2fe8-432f-9cdd-d28c0c01960d.jpg?v=1796816113"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520336724",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLSNB",
+          "price": 8999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520336731",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLSNB",
+          "price": 8999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520336748",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLSNB",
+          "price": 8999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520336755",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLSNB",
+          "price": 8999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Beige Solid Trouser - Oak",
+      "handle": "beige-solid-trouser-oak",
+      "description": "A smooth, clean-front finish gives this trouser its sharp, uncluttered look. Beige brings a neutral base that pairs easily with most shirts already in rotation. The stretch fabric blend moves with you while holding its shape through long days. Cut in the slim fit with a mid-rise waist, it sits naturally without pulling. A stretchable waistband adjusts to your waistline, and the wrinkle-resistant finish keeps it looking fresh from morning meetings to evening plans. Styling Tip Keep a navy knit layered underneath for cooler office days. Highlights - Stretchable waistband adjusts to waistline - Slim comfort fit, mid-rise waist - Wrinkle-resistant finish for lasting neatness",
+      "vendor": "Blackberrys",
+      "categorySlug": "men-trousers",
+      "categoryName": "men-trousers",
+      "tags": [
+        "ALLBOTTOMWEAR",
+        "ALLBTL",
+        "APPARELS",
+        "FIRSTLOVE",
+        "FRESHWARDROBE",
+        "PROMOAW1",
+        "PROMOAW24",
+        "RETURNABLE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/beige-solid-trouser-oak_1_4b572ed5-ec3d-4490-8869-cb35f4ffcefa.jpg?v=1796816121",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/beige-solid-trouser-oak_2_3c1be93b-e2ec-4796-ae9c-3358380d3f32.jpg?v=1796816121",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/beige-solid-trouser-oak_3_9c1312d3-61ad-453b-8922-858a8da8d537.jpg?v=1796816121",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/beige-solid-trouser-oak_4_0d2bb77e-3619-4660-a1be-a1c70de54fb2.jpg?v=1796816121"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520440032",
+          "title": "28",
+          "size": "28",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520440049",
+          "title": "30",
+          "size": "30",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520440056",
+          "title": "32",
+          "size": "32",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520440063",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Off White Techpro Textured Blazer - Bexit",
+      "handle": "off-white-techpro-textured-blazer-bexit",
+      "description": "The flap pockets sit low on this long blazer, keeping the front clean and structured. Off White anchors the whole look, staying sharp against darker trousers instead of fading into the background. The stretch fabric blend moves with you through long days, while the slim fit keeps the silhouette lean without feeling tight. A notch lapel and button closure finish it with the right amount of formality for work or evening wear. Styling Tip Anchor it with charcoal trousers and a crisp white shirt for a sharp dinner look. Highlights - Slim fit silhouette - Notch lapel with flap pockets - Stretch fabric for easy movement",
+      "vendor": "Blackberrys",
+      "categorySlug": "blazers",
+      "categoryName": "Blazers",
+      "tags": [
+        "ALLSNB",
+        "APPARELS",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "NETWORK",
+        "PROMOAW24"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/off-white-techpro-textured-blazer-bexit_1_c8a9e81a-223f-4744-bfca-c61cb836f310.jpg?v=1796816118",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/off-white-techpro-textured-blazer-bexit_2_a9ebc680-2cf0-49ac-842c-dbea6c08dd44.jpg?v=1796816119",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/off-white-techpro-textured-blazer-bexit_3_99c64f56-63ac-4e9c-9a20-d8ab0698b287.jpg?v=1796816119",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/off-white-techpro-textured-blazer-bexit_4_5090fa99-2446-4d1a-8e65-6ca7537ed7ce.jpg?v=1796816119"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520336632",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLSNB",
+          "price": 8999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520336649",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLSNB",
+          "price": 8999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520336656",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLSNB",
+          "price": 8999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520336663",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLSNB",
+          "price": 8999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Navy Three Piece Textured Suit - Orik",
+      "handle": "navy-three-piece-textured-suit-orik",
+      "description": "Black-tie dinners and formal evenings call for this shawl lapel 3-piece suit. Navy brings a quiet sharpness here, set off by the satin lapel and matching waistcoat buttons. The regular fit traces a clean line through the jacket and waistcoat, with a tapered trouser to match. A two-button front, flap pockets and a single back vent keep the finish structured. Wear it as a set or split the pieces for different occasions. Styling Tip Style the waistcoat under a plain white shirt for a sharper formal edge. Highlights - Shawl lapel with satin trim - Regular fit through jacket and trouser - Includes jacket, trouser and waistcoat",
+      "vendor": "Blackberrys",
+      "categorySlug": "three-piece-suits",
+      "categoryName": "Three Piece Suits",
+      "tags": [
+        "ALLDIGITM",
+        "ALLSNB",
+        "APPARELS",
+        "AW26",
+        "blazers_slim",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "FRESHWARDROBE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-three-piece-textured-suit-orik_1_ce153f7d-a104-4979-87a0-f616df0847e5.jpg?v=1796816118",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-three-piece-textured-suit-orik_2_9a54909a-3600-4319-b6fd-4e0c01223356.jpg?v=1796816118",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-three-piece-textured-suit-orik_3_3dfd3c29-b3f4-4304-b8a4-2bc7d7264caf.jpg?v=1796816118",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-three-piece-textured-suit-orik_4_c478b811-507a-449f-8896-306326b48b18.jpg?v=1796816118"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520306048",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLDIGITM",
+          "price": 14999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520306055",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLDIGITM",
+          "price": 14999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520306062",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLDIGITM",
+          "price": 14999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520306079",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLDIGITM",
+          "price": 14999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Mid Brown Textured Blazer - Nekon",
+      "handle": "mid-brown-textured-blazer-nekon",
+      "description": "Mid Brown lands somewhere between camel and chocolate, a shade that slots in easily next to navy and black without fighting for attention. This long blazer comes in a slim fit with a structured pattern that holds its shape through the day. The stretch fabric moves with you, while the button closure keeps the front clean and tailored. Built for client meetings or evening plans where a blazer feels right but a suit feels too much. Styling Tip Match it with a brown shirt and black trousers for a tonal formal look. Highlights - Slim fit silhouette - Structured pattern throughout - Stretch fabric for movement",
+      "vendor": "Blackberrys",
+      "categorySlug": "blazers",
+      "categoryName": "Blazers",
+      "tags": [
+        "ALLSNB",
+        "APPARELS",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "NETWORK",
+        "PROMOAW24"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mid-brown-textured-blazer-nekon_1_91b31b96-6f3c-4f64-8afe-7ed10637455e.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mid-brown-textured-blazer-nekon_2_53a1840f-6596-44da-84c2-c969a23e2047.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mid-brown-textured-blazer-nekon_3_f21b2952-651e-4d7a-a6c3-5b459c541ec8.jpg?v=1796816114",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mid-brown-textured-blazer-nekon_4_37c83f27-9a3e-4cc2-8c80-c8eaf44a20ee.jpg?v=1796816114"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520236123",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLSNB",
+          "price": 7999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520236130",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLSNB",
+          "price": 7999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520236147",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLSNB",
+          "price": 7999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520236154",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLSNB",
+          "price": 7999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Olive Three Piece Textured Suit - Orik",
+      "handle": "olive-three-piece-textured-suit-orik",
+      "description": "Black-tie dinners and formal evenings call for this shawl lapel 3-piece suit. Olive brings a quiet sharpness here, set off by the satin lapel and matching waistcoat buttons. The regular fit traces a clean line through the jacket and waistcoat, with a tapered trouser to match. A two-button front, flap pockets and a single back vent keep the finish structured. Wear it as a set or split the pieces for different occasions. Styling Tip Style the waistcoat under a plain white shirt for a sharper formal edge. Highlights - Shawl lapel with satin trim - Regular fit through jacket and trouser - Includes jacket, trouser and waistcoat",
+      "vendor": "Blackberrys",
+      "categorySlug": "three-piece-suits",
+      "categoryName": "Three Piece Suits",
+      "tags": [
+        "ALLDIGITM",
+        "ALLSNB",
+        "APPARELS",
+        "AW26",
+        "blazers_slim",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "FRESHWARDROBE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/olive-three-piece-textured-suit-orik_1_65356907-6e60-4686-869e-cc54310f6872.jpg?v=1796816114",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/olive-three-piece-textured-suit-orik_2_8a01d67e-1763-40b0-8a92-5c7d057750bd.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/olive-three-piece-textured-suit-orik_3_e93199d5-1d80-401c-8e1e-b43b94701eca.jpg?v=1796816114",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/olive-three-piece-textured-suit-orik_4_c265c1df-a288-4538-b866-eb671fe4bd26.jpg?v=1796816113"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520305904",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLDIGITM",
+          "price": 14999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520305911",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLDIGITM",
+          "price": 14999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520305928",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLDIGITM",
+          "price": 14999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520305935",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLDIGITM",
+          "price": 14999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Wine Three Piece Textured Suit - Orik",
+      "handle": "wine-three-piece-textured-suit-orik",
+      "description": "Black-tie dinners and formal evenings call for this shawl lapel 3-piece suit. Wine brings a quiet sharpness here, set off by the satin lapel and matching waistcoat buttons. The regular fit traces a clean line through the jacket and waistcoat, with a tapered trouser to match. A two-button front, flap pockets and a single back vent keep the finish structured. Wear it as a set or split the pieces for different occasions. Styling Tip Style the waistcoat under a plain white shirt for a sharper formal edge. Highlights - Shawl lapel with satin trim - Regular fit through jacket and trouser - Includes jacket, trouser and waistcoat",
+      "vendor": "Blackberrys",
+      "categorySlug": "three-piece-suits",
+      "categoryName": "Three Piece Suits",
+      "tags": [
+        "ALLDIGITM",
+        "ALLSNB",
+        "APPARELS",
+        "AW26",
+        "blazers_slim",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "FRESHWARDROBE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/wine-three-piece-textured-suit-orik_1_de0d4221-6bbe-49c0-b3f7-4236777a2341.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/wine-three-piece-textured-suit-orik_2_9e49411e-8d35-469c-ab19-98f80b6ed4cd.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/wine-three-piece-textured-suit-orik_3_fca44d20-aff5-4798-915a-ad62edd990b4.jpg?v=1796816114",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/wine-three-piece-textured-suit-orik_4_4516efe3-9938-4161-a307-60f7d1a8a40b.jpg?v=1796816113"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520305973",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLDIGITM",
+          "price": 14999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520305980",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLDIGITM",
+          "price": 14999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520305997",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLDIGITM",
+          "price": 14999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520306000",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLDIGITM",
+          "price": 14999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Navy Textured Blazer - Nekon",
+      "handle": "navy-textured-blazer-nekon",
+      "description": "A fine structured surface runs through this knit blazer, giving it a tailored edge without any stiffness. Navy holds its own against a crisp shirt and tie, grounding the look without competing for attention. The slim fit keeps the silhouette lean through the body and sleeve. A button closure, notch lapel and flap pockets finish it with a formal line, while stretch in the knit keeps movement easy through long meetings or travel days. Styling Tip Finish with a crisp shirt, silk tie and pocket square for client-facing days. Highlights - Slim fit through body and sleeve - Stretch knit for ease of movement - Flap pockets with notch lapel",
+      "vendor": "Blackberrys",
+      "categorySlug": "blazers",
+      "categoryName": "Blazers",
+      "tags": [
+        "ALLSNB",
+        "APPARELS",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "NETWORK",
+        "PROMOAW24"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-textured-blazer-nekon_1_6bd019a4-a8ea-42b7-88db-fc347d99b2e0.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-textured-blazer-nekon_2_05f011b6-3d48-4d09-be2e-9cd067c55d1b.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-textured-blazer-nekon_3_cf29d41b-5f0e-48cf-a549-f8e5a682f671.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-textured-blazer-nekon_4_7ca8d238-8806-468f-bb58-dcdf911fcb68.jpg?v=1796816113"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520236031",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLSNB",
+          "price": 7999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520236048",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLSNB",
+          "price": 7999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520236055",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLSNB",
+          "price": 7999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520236062",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLSNB",
+          "price": 7999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Teal Three Piece Textured Suit - Liston",
+      "handle": "teal-three-piece-textured-suit-liston",
+      "description": "A fine dobby texture runs through this three-piece suit, catching light without ever looking loud. Teal leans away from the usual flat formalwear shade, giving the jacket, waistcoat and trouser a quiet richness instead. The notch lapel jacket and waistcoat pair with a regular fit trouser at mid rise, cut close through the body for a sharp line. Flap pockets and button closures keep the finish clean and traditional. It's built for weddings, receptions and formal evenings that call for the full set. Styling Tip Team the jacket with the waistcoat alone on warmer evenings for a lighter formal look. Highlights - Notch lapel 3-piece construction - Regular fit through jacket and trouser - Flap pockets with button closure",
+      "vendor": "Blackberrys",
+      "categorySlug": "three-piece-suits",
+      "categoryName": "Three Piece Suits",
+      "tags": [
+        "ALLDIGITM",
+        "ALLSNB",
+        "APPARELS",
+        "blazers_slim",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "FRESHWARDROBE",
+        "RETURNABLE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/teal-three-piece-textured-suit-liston_1_8d5e9c16-21e3-4286-b00c-fd4b2b92846b.jpg?v=1796816119",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/teal-three-piece-textured-suit-liston_2_9fad7306-4f29-4773-b311-2b068373ed33.jpg?v=1796816118",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/teal-three-piece-textured-suit-liston_3_646c35c5-58b5-4217-b02b-d15e99ab9d62.jpg?v=1796816119",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/teal-three-piece-textured-suit-liston_4_a477e9da-7437-41b4-b476-970b8276cf18.jpg?v=1796816119"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520216798",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLDIGITM",
+          "price": 17999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520216804",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLDIGITM",
+          "price": 17999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520216811",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLDIGITM",
+          "price": 17999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520216828",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLDIGITM",
+          "price": 17999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Black Three Piece Luxe Textured Suit - Kaizen",
+      "handle": "black-three-piece-luxe-textured-suit-kaizen",
+      "description": "A dobby weave runs through this three-piece suit, adding subtle texture that catches the light without shouting for attention. Black anchors the whole look, making the waistcoat and jacket easy to dress up or down. Cut in a regular fit with a peak lapel, single-button jacket, flap pockets and mid-rise trousers, it holds its shape through long formal days. The waistcoat adds a layer of structure for weddings and events needing extra polish. Styling Tip Anchor the outfit with a textured tie and pocket square for festive occasions. Highlights - Peak lapel single-button jacket - Flap pockets with mid-rise trousers - Dobby weave adds subtle texture",
+      "vendor": "Blackberrys",
+      "categorySlug": "three-piece-suits",
+      "categoryName": "Three Piece Suits",
+      "tags": [
+        "ALLDIGITM",
+        "ALLSNB",
+        "APPARELS",
+        "AW26",
+        "blazers_slim",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "FRESHWARDROBE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-three-piece-luxe-textured-suit-kaizen_1_d8c76272-3973-45ab-924c-72204998ba38.jpg?v=1796816114",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-three-piece-luxe-textured-suit-kaizen_2_3bd780ec-6050-44ba-8a52-4a34040ef758.jpg?v=1796816114",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-three-piece-luxe-textured-suit-kaizen_3_eee9dada-1759-4feb-abab-a8b1a1dba7c4.jpg?v=1796816114",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-three-piece-luxe-textured-suit-kaizen_4_e047b4ef-7df9-4ab9-b59f-243ecf6fb018.jpg?v=1796816115"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520192221",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLDIGITM",
+          "price": 25999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520192238",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLDIGITM",
+          "price": 25999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520192245",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLDIGITM",
+          "price": 25999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520192252",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLDIGITM",
+          "price": 25999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Navy Three Piece Luxe Textured Suit - Kaizen",
+      "handle": "navy-three-piece-luxe-textured-suit-kaizen",
+      "description": "Navy holds its ground against every other suit in the cupboard, reading formal without turning sombre. This single-breasted peak lapel suit comes as a three-piece with a matching waistcoat, cut in a dobby weave that adds subtle texture under light. The regular fit runs clean through the jacket and trousers, with a mid-rise waist keeping the line sharp. Flap pockets and button closures round off the finishing. Built for weddings, formal events and any occasion that calls for a complete look. Styling Tip Finish the look with a pocket square and leather oxfords for weddings. Highlights - Regular fit through jacket and trousers - Dobby weave adds subtle texture - Flap pockets with button closure",
+      "vendor": "Blackberrys",
+      "categorySlug": "three-piece-suits",
+      "categoryName": "Three Piece Suits",
+      "tags": [
+        "ALLDIGITM",
+        "ALLSNB",
+        "APPARELS",
+        "AW26",
+        "blazers_slim",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "FRESHWARDROBE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-three-piece-luxe-textured-suit-kaizen_1_89c8a833-39b8-4b51-b063-73f9b82f2cbe.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-three-piece-luxe-textured-suit-kaizen_2_d2c09b98-b5b7-4022-a5ba-bfd68904e61c.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-three-piece-luxe-textured-suit-kaizen_3_044ec7e7-58c2-4c05-8061-46d9000437a1.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/navy-three-piece-luxe-textured-suit-kaizen_4_9335b6b3-3782-4f93-943f-79e85e76a870.jpg?v=1796816113"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520192290",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLDIGITM",
+          "price": 25999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520192306",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLDIGITM",
+          "price": 25999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520192313",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLDIGITM",
+          "price": 25999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520192320",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLDIGITM",
+          "price": 25999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Brown Textured Trouser - Mordo",
+      "handle": "brown-textured-trouser-mordo",
+      "description": "The slim fit cuts a lean line from hip to hem, built for men who like their trousers tailored close. Brown leans away from basic black here, giving formal dressing a warmer, more grounded edge. A subtle textured weave adds depth without shouting for attention. Low rise, a regular waistband and cross pockets keep the front clean, while the button closure finishes things simply. Reliable for office days and client meetings alike. Styling Tip Style it with a crisp white shirt and tan brogues for a sharp daytime look. Highlights - Low-rise slim fit silhouette - Subtle textured structure fabric - Cross pocket construction",
+      "vendor": "Blackberrys",
+      "categorySlug": "men-trousers",
+      "categoryName": "men-trousers",
+      "tags": [
+        "ALLBOTTOMWEAR",
+        "ALLBTL",
+        "APPARELS",
+        "FIRSTLOVE",
+        "FRESHWARDROBE",
+        "PROMOAW1",
+        "PROMOAW24",
+        "RETURNABLE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/brown-textured-trouser-mordo_1_54b0aa76-6b1b-4e1b-8b77-6207a79fc3e1.jpg?v=1796816116",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/brown-textured-trouser-mordo_2_177df9e0-cd2f-44a4-b9ad-bab0e8ea8628.jpg?v=1796816116",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/brown-textured-trouser-mordo_3_30760f38-eb1c-44fc-8cfc-fb277d41933d.jpg?v=1796816116",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/brown-textured-trouser-mordo_4_94bdd6a1-351e-4c02-bc78-52cd569da7ee.jpg?v=1796816116"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520197196",
+          "title": "28",
+          "size": "28",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520197202",
+          "title": "30",
+          "size": "30",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520197219",
+          "title": "32",
+          "size": "32",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520197226",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Teal Three Piece Textured Suit - Mikasa",
+      "handle": "teal-three-piece-textured-suit-mikasa",
+      "description": "Regular fit shapes this three-piece suit with waistcoat, notch lapel jacket and trousers. Teal lifts the whole look, reading far sharper under lights than a plain black would. The dobby weave adds subtle texture without shouting about it, while the mid-rise trousers and button closure keep the fit clean. A versatile pick for weddings, receptions or any evening that calls for a proper three-piece. Styling Tip Try a tonal pocket square to tie the waistcoat and jacket together without adding more colour. Highlights - Dobby weave adds subtle texture - Three-piece construction with waistcoat - Mid-rise trousers with button closure",
+      "vendor": "Blackberrys",
+      "categorySlug": "three-piece-suits",
+      "categoryName": "Three Piece Suits",
+      "tags": [
+        "ALLDIGITM",
+        "ALLSNB",
+        "APPARELS",
+        "AW26",
+        "blazers_slim",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "FRESHWARDROBE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/teal-three-piece-textured-suit-mikasa_1_cc2c9746-14c9-4501-8b58-87de8c64e520.jpg?v=1796816117",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/teal-three-piece-textured-suit-mikasa_2_7c315a08-db1d-4746-8541-2beb2658eb52.jpg?v=1796816117",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/teal-three-piece-textured-suit-mikasa_3_363a18d4-1bb1-4b37-8055-ec09f334456c.jpg?v=1796816118",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/teal-three-piece-textured-suit-mikasa_4_60bbaf3b-b39c-43ee-9757-6badfee5fe42.jpg?v=1796816117"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520192016",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLDIGITM",
+          "price": 22999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520192023",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLDIGITM",
+          "price": 22999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520192030",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLDIGITM",
+          "price": 22999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520192047",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLDIGITM",
+          "price": 22999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Wine Three Piece Textured Suit - Mikasa",
+      "handle": "wine-three-piece-textured-suit-mikasa",
+      "description": "Regular fit shapes this three-piece suit with waistcoat, notch lapel jacket and trousers. Wine lifts the whole look, reading far sharper under lights than a plain black would. The dobby weave adds subtle texture without shouting about it, while the mid-rise trousers and button closure keep the fit clean. A versatile pick for weddings, receptions or any evening that calls for a proper three-piece. Styling Tip Try a tonal pocket square to tie the waistcoat and jacket together without adding more colour. Highlights - Dobby weave adds subtle texture - Three-piece construction with waistcoat - Mid-rise trousers with button closure",
+      "vendor": "Blackberrys",
+      "categorySlug": "three-piece-suits",
+      "categoryName": "Three Piece Suits",
+      "tags": [
+        "ALLDIGITM",
+        "ALLSNB",
+        "APPARELS",
+        "AW26",
+        "blazers_slim",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "FRESHWARDROBE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/wine-three-piece-textured-suit-mikasa_1_8d9a9806-4783-4bc2-a1c4-abea25201a24.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/wine-three-piece-textured-suit-mikasa_2_89003772-9838-469e-897e-1336517efdff.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/wine-three-piece-textured-suit-mikasa_3_d285587f-e27b-40fa-86a6-7863928fccf5.jpg?v=1796816113",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/wine-three-piece-textured-suit-mikasa_4_53ed3d4e-6e47-4057-884a-973d0f9208a5.jpg?v=1796816113"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520191941",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLDIGITM",
+          "price": 22999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520191958",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLDIGITM",
+          "price": 22999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520191965",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLDIGITM",
+          "price": 22999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520191972",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLDIGITM",
+          "price": 22999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Beige Textured Trouser - Waffle",
+      "handle": "beige-textured-trouser-waffle",
+      "description": "Beige lifts this trouser above the usual formal rotation, pairing easily with darker jackets or a crisp white shirt. The structured texture adds quiet interest without shouting for attention. Cut in a comfort fit with mid-rise waist and regular waistband, it moves easily thanks to 4-way stretch in the bi-stretch fabric. Cross pockets and a clean button closure keep the front smooth and uncluttered. It holds its shape through long days at work. Styling Tip Team it with a navy blazer and brown loafers for client meetings. Highlights - Comfort fit with mid-rise waist - 4-way stretch for ease of movement - Cross pockets with clean button closure",
+      "vendor": "Blackberrys",
+      "categorySlug": "men-trousers",
+      "categoryName": "men-trousers",
+      "tags": [
+        "ALLBOTTOMWEAR",
+        "ALLBTL",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "FRESHWARDROBE",
+        "PROMOAW1",
+        "PROMOAW24"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/beige-textured-trouser-waffle_1_87e9fa89-2c54-48c9-a6b6-5c38f4aaff74.jpg?v=1796816115",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/beige-textured-trouser-waffle_2_d8211f80-cf13-4c07-8bbc-afbd6407ebde.jpg?v=1796816115",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/beige-textured-trouser-waffle_3_2edab4b0-07d0-4122-b2f7-4bdfd7aef44c.jpg?v=1796816115",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/beige-textured-trouser-waffle_4_53416a79-0a42-446e-94d5-09350ff55b80.jpg?v=1796816116"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520187142",
+          "title": "28",
+          "size": "28",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520187159",
+          "title": "30",
+          "size": "30",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520187166",
+          "title": "32",
+          "size": "32",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520187173",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Dark Grey Techpro Solid Trouser - Ashley",
+      "handle": "dark-grey-techpro-solid-trouser-ashley",
+      "description": "Nylon-elastane stretch fabric keeps this trouser wrinkle-resistant and dry through long days. Dark Grey shifts it away from basic black, giving formalwear a sharper, understated edge. Cut in the slim fit with a low-rise, stretch waistband, it sits clean through the hip and tapers neatly to the hem. A clean front, cross pockets and button closure keep the silhouette streamlined. Reliable for office days and client meetings alike. Styling Tip Wear it with a crisp white shirt and black derbies for sharp formal days. Highlights - Stretch fabric for easy movement - Wrinkle-resistant, smart dry finish - Low-rise stretch waistband",
+      "vendor": "Blackberrys",
+      "categorySlug": "men-trousers",
+      "categoryName": "men-trousers",
+      "tags": [
+        "ALLBOTTOMWEAR",
+        "ALLBTL",
+        "APPARELS",
+        "FIRSTLOVE",
+        "FRESHWARDROBE",
+        "PROMOAW1",
+        "PROMOAW24",
+        "RETURNABLE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/dark-grey-techpro-solid-trouser-ashley_1_f2a249f5-e18b-4fdb-877b-22ba014e3f70.jpg?v=1796816117",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/dark-grey-techpro-solid-trouser-ashley_2_3d79c5ad-6028-4314-819a-b2ae9a4b0980.jpg?v=1796816117",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/dark-grey-techpro-solid-trouser-ashley_3_01cb355e-e737-4644-9137-e871996f2e78.jpg?v=1796816118",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/dark-grey-techpro-solid-trouser-ashley_4_104855a5-4c60-41c8-97f9-4e416615e3bd.jpg?v=1796816118"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520195444",
+          "title": "28",
+          "size": "28",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3799,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520195451",
+          "title": "30",
+          "size": "30",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3799,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520195468",
+          "title": "32",
+          "size": "32",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3799,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520195475",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLBOTTOMWEAR",
+          "price": 3799,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Beige Unwrinkle Stripe Shirt - Mayor",
+      "handle": "beige-unwrinkle-stripe-shirt-mayor",
+      "description": "The Comfort fit sets an easy, no-fuss line through chest and shoulder. Beige shifts this shirt away from the usual white-and-blue rotation, with fine white stripes keeping it sharp rather than flat. Woven in 100% cotton, it breathes well through long desk hours. A semi-cut away collar frames the neck cleanly, while the single chest pocket and front placket keep the front tidy. Full sleeves finish at buttoned cuffs for a neat, formal close. Styling Tip Anchor it with brown trousers and a leather belt for a grounded office look. Highlights - Comfort fit - Semi-cut away collar - 100% cotton fabric",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/beige-unwrinkle-stripe-shirt-mayor_1_534197b5-8b34-4373-aae0-042fe9e77825.jpg?v=1796816124",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/beige-unwrinkle-stripe-shirt-mayor_2_7ce0bdbe-547c-4067-9fde-7dfb90fdd76e.jpg?v=1796816124",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/beige-unwrinkle-stripe-shirt-mayor_3_09b9edf7-1713-4e35-9acc-248092e68c48.jpg?v=1796816125",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/beige-unwrinkle-stripe-shirt-mayor_4_63e8fbec-a72a-4810-bacc-bdfa0c5835ef.jpg?v=1796816125"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520152706",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152713",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152720",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152737",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Mint Unwrinkle Stripe Shirt - Mayor",
+      "handle": "mint-unwrinkle-stripe-shirt-mayor",
+      "description": "The Comfort fit sets an easy, no-fuss line through chest and shoulder. Mint shifts this shirt away from the usual white-and-blue rotation, with fine white stripes keeping it sharp rather than flat. Woven in 100% cotton, it breathes well through long desk hours. A semi-cut away collar frames the neck cleanly, while the single chest pocket and front placket keep the front tidy. Full sleeves finish at buttoned cuffs for a neat, formal close. Styling Tip Anchor it with brown trousers and a leather belt for a grounded office look. Highlights - Comfort fit - Semi-cut away collar - 100% cotton fabric",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mint-unwrinkle-stripe-shirt-mayor_1_4d4faf4c-77d8-4571-b4ca-b4b3f83f61a0.jpg?v=1796816127",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mint-unwrinkle-stripe-shirt-mayor_2_da05d4ac-60a1-45ac-a43d-d6ee82a88a19.jpg?v=1796816127",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mint-unwrinkle-stripe-shirt-mayor_3_d4fcd1d2-7fef-469d-8df8-2f53909130a1.jpg?v=1796816127",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mint-unwrinkle-stripe-shirt-mayor_4_ac8ef724-5ab8-4b59-893f-92412a17dbe8.jpg?v=1796816127"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520152621",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152638",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152645",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152652",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "White Textured Shirt - Hatch",
+      "handle": "white-textured-shirt-hatch",
+      "description": "Dobby weave gives this shirt a subtle self-texture that reads sharp under office light without shouting for attention. White lifts the whole look, staying crisp against dark trousers and easy to repeat through the work week. Cut in the Comfort fit, it sits comfortably without excess bulk at the waist or chest. A semi-cut away collar holds its shape through the day, while the patch pocket and button placket keep the front clean. Reliable for boardrooms and long shifts alike. Styling Tip Finish with a navy blazer and brown brogues for a polished evening meeting. Highlights - Dobby weave for subtle texture - Semi-cut away collar - Patch pocket detail",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/white-textured-shirt-hatch_1_137f3a10-7844-48c6-b83a-b77f86d52904.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/white-textured-shirt-hatch_2_e0fa12b4-057f-4358-8990-32154c1c3ff2.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/white-textured-shirt-hatch_3_9d684e04-a106-4e29-889c-908f46a312b5.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/white-textured-shirt-hatch_4_520444bb-d3c7-4007-bf52-b118e3c816bb.jpg?v=1796816126"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520152461",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 2625,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152478",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 2625,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152485",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 2625,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152492",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 2625,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Blue Giza Cotton Stripe Shirt - Mitikah",
+      "handle": "blue-giza-cotton-stripe-shirt-mitikah",
+      "description": "Fine hairline stripes run through this shirt, giving the cotton a subtle texture instead of a flat finish. Blue keeps the look calm next to grey or charcoal trousers, which makes it an easy pick on busy mornings. Cut in the Comfort fit, it sits comfortably through the body without feeling boxy. A spread collar, button-down placket and single chest pocket keep the front clean. Finished with full sleeves and button cuffs, it reads sharp through long desk hours. Styling Tip Pair it with navy trousers and brown loafers for a relaxed office look. Highlights - Comfort fit - 100% cotton for breathability - Button-down placket with chest pocket",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/blue-giza-cotton-stripe-shirt-mitikah_1_554de551-e3f5-429c-b5ec-c235386fc728.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/blue-giza-cotton-stripe-shirt-mitikah_2_623ecda3-e2e9-49d4-a808-2269fee56ee9.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/blue-giza-cotton-stripe-shirt-mitikah_3_1e2d0464-cd0d-47c6-b7c9-bb0be4788ad7.jpg?v=1796816127",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/blue-giza-cotton-stripe-shirt-mitikah_4_897cdc9d-3cc2-423b-93c8-4898bc3b9536.jpg?v=1796816126"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520152782",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152799",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152805",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152812",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Black Giza Cotton Stripe Shirt - Mitikah",
+      "handle": "black-giza-cotton-stripe-shirt-mitikah",
+      "description": "Fine hairline stripes run through this shirt, giving the cotton a subtle texture instead of a flat finish. Black keeps the look calm next to grey or charcoal trousers, which makes it an easy pick on busy mornings. Cut in the Comfort fit, it sits comfortably through the body without feeling boxy. A spread collar, button-down placket and single chest pocket keep the front clean. Finished with full sleeves and button cuffs, it reads sharp through long desk hours. Styling Tip Pair it with navy trousers and brown loafers for a relaxed office look. Highlights - Comfort fit - 100% cotton for breathability - Button-down placket with chest pocket",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "AW26",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-giza-cotton-stripe-shirt-mitikah_1_589b57f1-f0c4-4818-b6cb-047b9c9c60e8.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-giza-cotton-stripe-shirt-mitikah_2_ac7bd412-9972-4849-95a6-a34bb295422f.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-giza-cotton-stripe-shirt-mitikah_3_164bc68d-cf51-402b-b9c5-fd3e5b6be708.jpg?v=1796816127",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/black-giza-cotton-stripe-shirt-mitikah_4_229058f9-0d77-4e54-9a41-2bd83fcb25e2.jpg?v=1796816126"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520152867",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152874",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152881",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520152898",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3599,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Brown Unwrinkle Solid Shirt - Sylvia",
+      "handle": "brown-unwrinkle-solid-shirt-sylvia",
+      "description": "Brown anchors this shirt in a shade that works harder than navy or white on a crowded hanger. Cut in the Regular fit, it sits close through the chest and shoulder without pulling, built for the Indian frame. The 100% cotton fabric breathes through long office hours and keeps its shape wash after wash. A patch pocket and button closure keep the front clean and simple. Finished with a collar neck that holds its line from morning meetings to evening plans. Styling Tip Match it with black trousers and a leather belt for a clean office look. Highlights - Regular fit for the Indian frame - 100% cotton for breathable comfort - Patch pocket with button closure",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE",
+        "HONCHOS4"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/brown-unwrinkle-solid-shirt-sylvia_1_c79f047b-1c16-4268-af9b-09a660d208d1.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/brown-unwrinkle-solid-shirt-sylvia_2_e588757b-c6ec-49e1-919d-ca3c1cfa6311.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/brown-unwrinkle-solid-shirt-sylvia_3_dc36ae2a-6c46-4e6d-a39a-1ae281117622.jpg?v=1796816126",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/brown-unwrinkle-solid-shirt-sylvia_4_dd7df96b-3d11-45ed-be2f-b2933e1efdc7.jpg?v=1796816126"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520150146",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520150153",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520150160",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520150177",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Mid Brown Unwrinkle Solid Shirt - Sylvia",
+      "handle": "mid-brown-unwrinkle-solid-shirt-sylvia",
+      "description": "Mid Brown works well against the usual navy and white rotation, giving formalwear a warmer edge without trying too hard. Cut from 100% cotton, this solid shirt stays breathable through long office hours. The India regular fit brings a high stance collar, cleaner chest and extended placket for a no-show waist. A patch pocket and button closure keep the finish clean and practical. It holds its shape well across evening meetings and client dinners alike. Styling Tip Style it with charcoal trousers and a leather belt for evening events. Highlights - India regular fit through chest and waist - 100% cotton for breathable comfort - Patch pocket with button closure",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE",
+        "HONCHOS4"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mid-brown-unwrinkle-solid-shirt-sylvia_1_cb338cbf-a65e-49af-ae8e-da193e879295.jpg?v=1796816123",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mid-brown-unwrinkle-solid-shirt-sylvia_2_3283d4b6-0615-4bf3-8069-fcea9de9cec0.jpg?v=1796816124",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mid-brown-unwrinkle-solid-shirt-sylvia_3_b2bbda23-2f86-4cfd-8dd9-a2d4468725e3.jpg?v=1796816124",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/mid-brown-unwrinkle-solid-shirt-sylvia_4_4d81fe19-bb49-434c-bd96-2733f11cb1c3.jpg?v=1796816124"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520145227",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520145234",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520145241",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520145258",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Olive Unwrinkle Solid Shirt - Sylvia",
+      "handle": "olive-unwrinkle-solid-shirt-sylvia",
+      "description": "Olive anchors this shirt in a shade that works harder than navy or white on a crowded hanger. Cut in the Regular fit, it sits close through the chest and shoulder without pulling, built for the Indian frame. The 100% cotton fabric breathes through long office hours and keeps its shape wash after wash. A patch pocket and button closure keep the front clean and simple. Finished with a collar neck that holds its line from morning meetings to evening plans. Styling Tip Match it with black trousers and a leather belt for a clean office look. Highlights - Regular fit for the Indian frame - 100% cotton for breathable comfort - Patch pocket with button closure",
+      "vendor": "Blackberrys",
+      "categorySlug": "formal-shirts",
+      "categoryName": "Formal Shirts",
+      "tags": [
+        "ALLFORMALSHIRTS",
+        "APPARELS",
+        "FIRSTLOVE",
+        "FORMAL SHIRT",
+        "fresheasyrewards",
+        "FRESHWARDROBE",
+        "GST_INCREASE",
+        "HONCHOS4"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/olive-unwrinkle-solid-shirt-sylvia_1_ce895ad0-37f3-4faf-90a6-e211d4feb1d0.jpg?v=1796816125",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/olive-unwrinkle-solid-shirt-sylvia_2_e0b94347-d06e-486b-8f61-abeed3dbf982.jpg?v=1796816125",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/olive-unwrinkle-solid-shirt-sylvia_3_6115423f-2cf7-404d-a584-88d0c33e3c1c.jpg?v=1796816125",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/olive-unwrinkle-solid-shirt-sylvia_4_a6cd0c15-0d29-42e7-a3f5-0c43c53e1aa5.jpg?v=1796816125"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520145388",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520145395",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520145401",
+          "title": "39",
+          "size": "39",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520145418",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLFORMALSHIRTS",
+          "price": 3199,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "title": "Grey Three Piece Textured Suit - Lan",
+      "handle": "grey-three-piece-textured-suit-lan",
+      "description": "Dobby weave gives this suit a subtle texture that catches the light without shouting for attention. Grey sits apart from the usual navy and black in a formal wardrobe, bringing quiet variety to repeat boardroom days. Cut in a regular fit with a notch lapel, the jacket pairs with a waistcoat and matching trousers for a sharp three-piece silhouette. The trousers sit at mid-rise with a techno waistband and flap pockets, finished with a button closure throughout. Styling Tip Team the waistcoat alone with a crisp white shirt for a sharper evening look. Highlights - Regular fit three-piece silhouette - Dobby weave adds subtle texture - Techno waistband with flap pockets",
+      "vendor": "Blackberrys",
+      "categorySlug": "three-piece-suits",
+      "categoryName": "Three Piece Suits",
+      "tags": [
+        "ALLDIGITM",
+        "ALLSNB",
+        "APPARELS",
+        "AW26",
+        "blazers_slim",
+        "FIRSTLOVE",
+        "FORMALSNB",
+        "FRESHWARDROBE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-three-piece-textured-suit-lan_1_ad577ff5-73a8-427c-ac32-80920ef9d8f7.jpg?v=1796816112",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-three-piece-textured-suit-lan_2_f786c75c-7828-4d50-9759-de2a018dc017.jpg?v=1796816112",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-three-piece-textured-suit-lan_3_495a3c7a-65fc-4871-8848-8032f864b8fc.jpg?v=1796816112",
+        "https://cdn.shopify.com/s/files/1/0569/0284/4581/files/grey-three-piece-textured-suit-lan_4_444d2255-47ac-4de9-9d0a-65f40e531eff.jpg?v=1796816112"
+      ],
+      "status": "ACTIVE",
+      "variants": [
+        {
+          "sku": "8909520116845",
+          "title": "34",
+          "size": "34",
+          "colour": "ALLDIGITM",
+          "price": 17999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520116852",
+          "title": "36",
+          "size": "36",
+          "colour": "ALLDIGITM",
+          "price": 17999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520116869",
+          "title": "38",
+          "size": "38",
+          "colour": "ALLDIGITM",
+          "price": 17999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        },
+        {
+          "sku": "8909520116876",
+          "title": "40",
+          "size": "40",
+          "colour": "ALLDIGITM",
+          "price": 17999,
+          "compareAtPrice": null,
+          "currency": "INR"
+        }
+      ]
+    }
+  ],
+  "fetchedAt": "2026-12-15T11:42:31.902Z",
+  "adapterUsed": "shopify-products-json"
+}

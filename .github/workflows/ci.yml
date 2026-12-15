@@ -1,0 +1,63 @@
+name: AgentStock CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: agentstock
+          POSTGRES_PASSWORD: agentstock_test
+          POSTGRES_DB: agentstock_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    env:
+      DATABASE_URL: postgresql://agentstock:agentstock_test@localhost:5432/agentstock_test?schema=public
+      JWT_ACCESS_SECRET: ci-access-secret-minimum-32-chars-ok
+      JWT_REFRESH_SECRET: ci-refresh-secret-minimum-32-chars-ok
+      AGENT_JWT_SECRET: ci-agent-secret-minimum-32-chars-ok
+      LLM_PROVIDER: fallback
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate Prisma client & migrate
+        run: |
+          npm --workspace=backend run prisma:generate
+          npx --workspace=backend prisma db push
+
+      - name: Seed database
+        run: npm run seed
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Unit & Integration Tests
+        run: npm test
+
+      - name: Build all workspaces
+        run: npm run build
