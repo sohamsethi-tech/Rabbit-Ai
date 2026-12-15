@@ -45,7 +45,13 @@ export async function buildApp() {
 
   const origins = env.CORS_ORIGINS.split(',').map((s) => s.trim()).filter(Boolean);
   await app.register(cors, {
-    origin: origins.length > 0 ? origins : true,
+    origin: (origin, callback) => {
+      if (!origin || origins.includes('*') || origins.includes(origin)) {
+        callback(null, true);
+        return;
+      }
+      callback(null, false);
+    },
     credentials: true,
     methods: ['GET', 'POST', 'PATCH', 'PUT', 'DELETE', 'OPTIONS'],
   });

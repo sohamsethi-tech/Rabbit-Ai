@@ -5,7 +5,7 @@ services:
     plan: free
     rootDir: .
     buildCommand: npm ci && npm --workspace=backend run prisma:generate && npm --workspace=backend run build
-    startCommand: npx --workspace=backend prisma migrate resolve --rolled-back 20261215114307_init || true && npx --workspace=backend prisma migrate deploy && npm --workspace=backend run start
+    startCommand: npx --workspace=backend prisma migrate resolve --rolled-back 20261215114307_init || true && npx --workspace=backend prisma migrate deploy && npm --workspace=backend run seed && npm --workspace=backend run start
     healthCheckPath: /healthz
     envVars:
       - key: NODE_ENV
@@ -23,7 +23,7 @@ services:
       - key: COOKIE_SECURE
         value: "true"
       - key: CORS_ORIGINS
-        sync: false
+        value: "https://rabbit-ai-three.vercel.app"
       - key: PUBLIC_API_URL
         sync: false
       - key: PUBLIC_FRONTEND_URL

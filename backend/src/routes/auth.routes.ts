@@ -96,7 +96,7 @@ export async function authRoutes(app: FastifyInstance) {
 
       reply.setCookie(REFRESH_COOKIE, refreshJwt, {
         httpOnly: true,
-        sameSite: 'lax',
+        sameSite: env.NODE_ENV === 'production' ? 'none' : 'lax',
         secure: env.COOKIE_SECURE,
         path: '/api/auth',
         maxAge: 7 * 86400,
@@ -162,7 +162,7 @@ export async function authRoutes(app: FastifyInstance) {
 
         reply.setCookie(REFRESH_COOKIE, nextRefresh, {
           httpOnly: true,
-          sameSite: 'lax',
+          sameSite: env.NODE_ENV === 'production' ? 'none' : 'lax',
           secure: env.COOKIE_SECURE,
           path: '/api/auth',
           maxAge: 7 * 86400,

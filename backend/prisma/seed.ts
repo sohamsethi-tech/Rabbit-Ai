@@ -50,6 +50,12 @@ export const DEMO_CREDENTIALS = {
 };
 
 async function main() {
+  const existingUserCount = await prisma.user.count();
+  if (existingUserCount > 0) {
+    console.log('Database already seeded; skipping startup seed.');
+    return;
+  }
+
   console.log('🌱 Seeding AgentStock database...');
   const rng = createRng(42026);
 
