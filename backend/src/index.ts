@@ -14,9 +14,15 @@ async function ensureDemoUsers() {
 
   for (const [email, password, name, role] of users) {
     const existing = await prisma.user.findUnique({ where: { email } });
+    const passwordHash = await hashPassword(password);
     if (!existing) {
       await prisma.user.create({
-        data: { email, passwordHash: await hashPassword(password), name, role, isActive: true },
+        data: { email, passwordHash, name, role, isActive: true },
+      });
+    } else {
+      await prisma.user.update({
+        where: { email },
+        data: { passwordHash, name, role, isActive: true, failedLogins: 0, lockedUntil: null },
       });
     }
   }

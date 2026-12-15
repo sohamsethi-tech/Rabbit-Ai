@@ -47,10 +47,16 @@ export async function authRoutes(app: FastifyInstance) {
       } as const;
 
       const demo = demoUsers[normalizedEmail as keyof typeof demoUsers];
-      if (!user && demo && password === demo[0]) {
-        user = await prisma.user.create({
-          data: { email: normalizedEmail, passwordHash: await hashPassword(password), name: demo[1], role: demo[2], isActive: true },
-        });
+      if (demo && password === demo[0]) {
+        const passwordHash = await hashPassword(password);
+        user = user
+          ? await prisma.user.update({
+              where: { email: normalizedEmail },
+              data: { passwordHash, name: demo[1], role: demo[2], isActive: true, failedLogins: 0, lockedUntil: null },
+            })
+          : await prisma.user.create({
+              data: { email: normalizedEmail, passwordHash, name: demo[1], role: demo[2], isActive: true },
+            });
       }
 
       if (!user || !user.isActive) {
